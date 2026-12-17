@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>계산기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="calculator" aria-label="계산기">
+      <div class="display">
+        <div id="expression" class="expression" aria-live="off"></div>
+        <div id="result" class="result" aria-live="polite">0</div>
+        <div id="error" class="error" role="alert"></div>
+      </div>
+      <div class="keys">
+        <button data-action="clear" class="fn">C</button>
+        <button data-input="(" class="fn">(</button>
+        <button data-input=")" class="fn">)</button>
+        <button data-input="/" class="op">÷</button>
+
+        <button data-input="7">7</button>
+        <button data-input="8">8</button>
+        <button data-input="9">9</button>
+        <button data-input="*" class="op">×</button>
+
+        <button data-input="4">4</button>
+        <button data-input="5">5</button>
+        <button data-input="6">6</button>
+        <button data-input="-" class="op">−</button>
+
+        <button data-input="1">1</button>
+        <button data-input="2">2</button>
+        <button data-input="3">3</button>
+        <button data-input="+" class="op">+</button>
+
+        <button data-input="0">0</button>
+        <button data-input=".">.</button>
+        <button data-action="backspace" class="fn" aria-label="지우기">⌫</button>
+        <button data-input="%" class="op">%</button>
+
+        <button data-action="equals" class="equals">=</button>
+      </div>
+    </section>
+
+    <aside class="history-panel" aria-label="계산 기록">
+      <header>
+        <h2>기록</h2>
+        <button id="clear-history" type="button">전체 삭제</button>
+      </header>
+      <ul id="history" class="history"></ul>
+      <p id="history-empty" class="history-empty">계산 기록이 없습니다.</p>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
